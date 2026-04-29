@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGMS Engenharia</title>
+    
+    <meta name="theme-color" content="#14b8c5">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="apple-touch-icon" href="logo-agms.jpg">
+
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+        body{font-family:Arial,Helvetica,sans-serif;background:#0b1118;color:#fff}
+        a{text-decoration:none;color:inherit}
+        .topbar{position:fixed;top:0;width:100%;z-index:1000;background:rgba(10,15,22,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+        .wrap{max-width:1200px;margin:auto;padding:0 20px}
+        .nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+        .logo{display:flex;align-items:center;gap:12px}
+        .logo img{height:58px;width:auto;object-fit:contain;border-radius:6px}
+        .logo span{font-size:28px;font-weight:700;color:#29c7d8}
+        .menu{display:flex;gap:28px;font-weight:700}.menu a:hover{color:#29c7d8}
+        .cta{background:#14b8c5;padding:12px 18px;border-radius:8px;color:#fff;font-weight:700}
+        .hero{min-height:100vh;background:linear-gradient(rgba(7,12,18,.72),rgba(7,12,18,.82)),url('https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1600&q=80') center/cover;display:flex;align-items:center;padding-top:90px}
+        .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+        .hero h1{font-size:58px;line-height:1.05;margin-bottom:18px}.hero h1 span{color:#29c7d8}
+        .hero p{font-size:22px;color:#d7e2ea;max-width:620px;margin-bottom:30px}
+        .btns{display:flex;gap:14px;flex-wrap:wrap}
+        .btn{padding:14px 22px;border-radius:10px;font-weight:700}
+        .primary{background:#14b8c5}.secondary{border:1px solid #29c7d8;color:#29c7d8}
+        .cards{padding:70px 0;background:#eef3f6;color:#111}
+        .cards h2,.about h2,.contact h2{text-align:center;font-size:38px;margin-bottom:34px}
+        .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+        .card{background:#fff;border-radius:14px;padding:26px;box-shadow:0 10px 25px rgba(0,0,0,.08)}
+        .card h3{margin-bottom:12px;color:#0f172a}.card p{color:#475569;line-height:1.5}
+        .about{padding:80px 0;background:#111827}.about p{max-width:850px;margin:0 auto;text-align:center;font-size:20px;line-height:1.7;color:#cbd5e1}
+        .contact{padding:80px 0;background:#0b1118}
+        .contact-box{max-width:760px;margin:0 auto;background:#111827;padding:40px;border-radius:16px;text-align:center}
+        .contact-box h3{color:#29c7d8; font-size: 22px; margin-bottom: 5px;}
+        .contact-box .crea-tag {color: #8aa0b4; font-size: 14px; margin-bottom: 10px; display: block; font-weight: bold;}
+        .contact-box p{margin:5px 0;color:#dbe5ee}
+        .sep {height: 1px; background: rgba(255,255,255,0.1); margin: 30px auto; width: 60%;}
+        .footer{padding:22px;text-align:center;background:#060a0f;color:#8aa0b4}
+        .whats{position:fixed;right:22px;bottom:22px;background:#25D366;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 10px 20px rgba(0,0,0,.25)}
+        @media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero h1{font-size:42px}.menu{display:none}}
+        @media(max-width:600px){.logo img{height:48px}.hero h1{font-size:34px}.hero p{font-size:18px}.cards h2,.about h2,.contact h2{font-size:30px}}
+    </style>
+</head>
+<body>
+
+<header class="topbar">
+    <div class="wrap nav">
+        <div class="logo">
+            <img src="logo-agms.jpg" alt="AGMS Engenharia">
+            <span>AGMS ENGENHARIA</span>
+        </div>
+        <nav class="menu">
+            <a href="#inicio">INÍCIO</a>
+            <a href="#servicos">SERVIÇOS</a>
+            <a href="#sobre">SOBRE</a>
+            <a href="#contato">CONTATO</a>
+        </nav>
+        <a class="cta" href="https://wa.me/5531993556822">Solicite um Orçamento</a>
+    </div>
+</header>
+
+<section class="hero" id="inicio">
+    <div class="wrap hero-grid">
+        <div>
+            <h1>Soluções em <span>Engenharia Mecânica</span> e Segurança do Trabalho</h1>
+            <p>Especialistas em projetos, ARTs, laudos e adequações industriais.</p>
+            <div class="btns">
+                <a class="btn primary" href="https://wa.me/5531993556822">Fale Conosco</a>
+                <a class="btn secondary" href="#servicos">Ver Serviços</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cards" id="servicos">
+    <div class="wrap">
+        <h2>Nossos Serviços</h2>
+        <div class="grid">
+            <div class="card"><h3>ART e Responsabilidade Técnica</h3><p>Emissão de ART e acompanhamento profissional.</p></div>
+            <div class="card"><h3>Laudos Técnicos</h3><p>Inspeções e documentação técnica especializada.</p></div>
+            <div class="card"><h3>NR-12 Adequações</h3><p>Segurança de máquinas conforme requisitos legais.</p></div>
+            <div class="card"><h3>Projetos Mecânicos</h3><p>Desenvolvimento de soluções industriais.</p></div>
+            <div class="card"><h3>Treinamentos</h3><p>Capacitação em segurança e operação.</p></div>
+            <div class="card"><h3>Memorial de Cálculo</h3><p>Dimensionamentos técnicos completos.</p></div>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="sobre">
+    <div class="wrap">
+        <h2>Sobre a AGMS</h2>
+        <p>Equipe formada por Engenheiros Mecânicos e de Segurança, com sólida experiência industrial e foco em performance operacional.</p>
+    </div>
+</section>
+
+<section class="contact" id="contato">
+    <div class="wrap">
+        <h2>Contato</h2>
+        <div class="contact-box">
+            <h3>Alex Gonçalves</h3>
+            <span class="crea-tag">CREA-MG: 416636</span>
+            <p>(31) 99355-6822</p>
+            <p>alex.goncalves@agms.eng.br</p>
+            
+            <div class="sep"></div>
+
+            <h3>Mário Siqueira</h3>
+            <span class="crea-tag">CREA-MG: 142118411-7</span>
+            <p>(35) 98878-9892</p>
+            <p>mario.siqueira@agms.eng.br</p>
+
+            <div class="sep"></div>
+            
+            <p><strong>Departamento Financeiro</strong></p>
+            <p>E-mail: financeiro@agms.eng.br</p>
+            <br>
+            <a class="cta" href="mailto:financeiro@agms.eng.br">Enviar Comprovante / Fatura</a>
+        </div>
+    </div>
+</section>
+
+<a class="
